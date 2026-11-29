@@ -1,13 +1,5 @@
 [
   {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 530",
-    "startTime": 1795919400,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-530",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓗ◉ AtCoder Heuristic Contest 075",
     "startTime": 1795946400,
@@ -118,6 +110,14 @@
     "duration": 86400,
     "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges",
     "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 530",
+    "startTime": 1795919400,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-530",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
