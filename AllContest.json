@@ -1,14 +1,6 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓗ◉ AtCoder Heuristic Contest 075",
-    "startTime": 1795946400,
-    "duration": 14400,
-    "url": "https://atcoder.jp/contests/ahc075",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0211 Beta",
     "startTime": 1796036400,
     "duration": 3600,
@@ -112,6 +104,22 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Grand Contest 080",
+    "startTime": 1797163200,
+    "duration": 10800,
+    "url": "https://atcoder.jp/contests/agc080",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓗ◉ AtCoder Heuristic Contest 075",
+    "startTime": 1795946400,
+    "duration": 14400,
+    "url": "https://atcoder.jp/contests/ahc075",
+    "status": "recent"
+  },
+  {
     "platform": "LeetCode",
     "name": "Weekly Contest 530",
     "startTime": 1795919400,
@@ -141,14 +149,6 @@
     "startTime": 1795777200,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0210",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0209 Beta",
-    "startTime": 1795690800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0209",
     "status": "recent"
   }
 ]
