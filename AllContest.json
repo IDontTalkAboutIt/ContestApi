@@ -1,18 +1,10 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0211 Beta",
-    "startTime": 1796036400,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0212 Beta",
+    "startTime": 1796122800,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0211",
-    "status": "future"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 030 (Rated)",
-    "startTime": 1796045400,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY031",
+    "url": "https://atcoder.jp/contests/awc0212",
     "status": "future"
   },
   {
@@ -104,12 +96,44 @@
     "status": "future"
   },
   {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 532",
+    "startTime": 1797129000,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-532",
+    "status": "future"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 080",
     "startTime": 1797163200,
     "duration": 10800,
     "url": "https://atcoder.jp/contests/agc080",
     "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+    "startTime": 1797258900,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2293",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 030 (Rated)",
+    "startTime": 1796045400,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY031",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0211 Beta",
+    "startTime": 1796036400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0211",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
@@ -133,22 +157,6 @@
     "startTime": 1795867200,
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc486",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1138 (Div. 3)",
-    "startTime": 1795790100,
-    "duration": 8100,
-    "url": "https://codeforces.com/contestRegistration/2292",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0210 Beta",
-    "startTime": 1795777200,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0210",
     "status": "recent"
   }
 ]
