@@ -48,6 +48,14 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1139 (Div. 2)",
+    "startTime": 1796481300,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2294",
+    "status": "future"
+  },
+  {
     "platform": "LeetCode",
     "name": "Weekly Contest 531",
     "startTime": 1796524200,
