@@ -1,18 +1,18 @@
 [
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0212 Beta",
-    "startTime": 1796122800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0212",
-    "status": "future"
-  },
-  {
     "platform": "CodeForces",
     "name": "Kotlin Heroes: Practice 15",
     "startTime": 1796135400,
     "duration": 604800,
     "url": "https://codeforces.com/contestRegistration/2286",
+    "status": "running"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0213 Beta",
+    "startTime": 1796209200,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0213",
     "status": "future"
   },
   {
@@ -128,6 +128,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0212 Beta",
+    "startTime": 1796122800,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0212",
+    "status": "recent"
+  },
+  {
     "platform": "CodeChef",
     "name": "Monday Munch - DSA Challenge 030 (Rated)",
     "startTime": 1796045400,
@@ -149,22 +157,6 @@
     "startTime": 1795946400,
     "duration": 14400,
     "url": "https://atcoder.jp/contests/ahc075",
-    "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 530",
-    "startTime": 1795919400,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-530",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Beginner Contest 486",
-    "startTime": 1795867200,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc486",
     "status": "recent"
   }
 ]
