@@ -8,14 +8,6 @@
     "status": "running"
   },
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0215 Beta",
-    "startTime": 1796382000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0215",
-    "status": "future"
-  },
-  {
     "platform": "HackerRank",
     "name": "RL Gym Hackathon",
     "startTime": 1796445000,
@@ -53,6 +45,22 @@
     "startTime": 1796524200,
     "duration": 5400,
     "url": "https://leetcode.com/contest/weekly-contest-531",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0216 Beta",
+    "startTime": 1796641200,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0216",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 032 (Rated)",
+    "startTime": 1796650200,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY032",
     "status": "future"
   },
   {
@@ -129,6 +137,14 @@
   },
   {
     "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0215 Beta",
+    "startTime": 1796382000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0215",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0214 Beta",
     "startTime": 1796295600,
     "duration": 3600,
@@ -149,14 +165,6 @@
     "startTime": 1796209200,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0213",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0212 Beta",
-    "startTime": 1796122800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0212",
     "status": "recent"
   }
 ]
