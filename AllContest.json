@@ -88,6 +88,14 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+    "startTime": 1797149100,
+    "duration": 18000,
+    "url": "https://codeforces.com/contestRegistration/2296",
+    "status": "future"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 080",
     "startTime": 1797163200,
@@ -117,6 +125,14 @@
     "startTime": 1797690600,
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-198",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+    "startTime": 1797768000,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc489",
     "status": "future"
   },
   {
@@ -157,14 +173,6 @@
     "startTime": 1796382000,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0215",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0214 Beta",
-    "startTime": 1796295600,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0214",
     "status": "recent"
   }
 ]
