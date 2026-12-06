@@ -16,14 +16,6 @@
     "status": "running"
   },
   {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 531",
-    "startTime": 1796524200,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-531",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0216 Beta",
     "startTime": 1796641200,
@@ -126,6 +118,14 @@
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-198",
     "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 531",
+    "startTime": 1796524200,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-531",
+    "status": "recent"
   },
   {
     "platform": "CodeForces",
