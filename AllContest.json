@@ -21,15 +21,7 @@
     "startTime": 1796727600,
     "duration": 1209600,
     "url": "https://codeforces.com/contestRegistration/2291",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0217 Beta",
-    "startTime": 1796727600,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0217",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "CodeForces",
@@ -37,6 +29,14 @@
     "startTime": 1796740500,
     "duration": 9000,
     "url": "https://codeforces.com/contestRegistration/2282",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0218 Beta",
+    "startTime": 1796814000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0218",
     "status": "future"
   },
   {
@@ -134,6 +134,14 @@
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc489",
     "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0217 Beta",
+    "startTime": 1796727600,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0217",
+    "status": "recent"
   },
   {
     "platform": "CodeChef",
