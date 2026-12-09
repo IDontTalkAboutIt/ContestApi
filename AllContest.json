@@ -16,19 +16,19 @@
     "status": "running"
   },
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0218 Beta",
-    "startTime": 1796814000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0218",
-    "status": "future"
-  },
-  {
     "platform": "CodeChef",
-    "name": "Starters 268",
+    "name": "Starters 268(Rated till 5 Star)",
     "startTime": 1796826600,
     "duration": 7200,
     "url": "https://www.codechef.com/START268",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0219 Beta",
+    "startTime": 1796900400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0219",
     "status": "future"
   },
   {
@@ -120,6 +120,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0218 Beta",
+    "startTime": 1796814000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0218",
+    "status": "recent"
+  },
+  {
     "platform": "CodeForces",
     "name": "Kotlin Heroes: Episode 15",
     "startTime": 1796740500,
@@ -157,14 +165,6 @@
     "startTime": 1796641200,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0216",
-    "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 531",
-    "startTime": 1796524200,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-531",
     "status": "recent"
   }
 ]
