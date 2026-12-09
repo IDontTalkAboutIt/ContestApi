@@ -1,13 +1,5 @@
 [
   {
-    "platform": "CodeForces",
-    "name": "Kotlin Heroes: Practice 15",
-    "startTime": 1796135400,
-    "duration": 604800,
-    "url": "https://codeforces.com/contestRegistration/2286",
-    "status": "running"
-  },
-  {
     "platform": "HackerRank",
     "name": "RL Gym Hackathon",
     "startTime": 1796445000,
@@ -22,14 +14,6 @@
     "duration": 1209600,
     "url": "https://codeforces.com/contestRegistration/2291",
     "status": "running"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Kotlin Heroes: Episode 15",
-    "startTime": 1796740500,
-    "duration": 9000,
-    "url": "https://codeforces.com/contestRegistration/2282",
-    "status": "future"
   },
   {
     "platform": "AtCoder",
@@ -136,6 +120,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Kotlin Heroes: Episode 15",
+    "startTime": 1796740500,
+    "duration": 9000,
+    "url": "https://codeforces.com/contestRegistration/2282",
+    "status": "recent"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Kotlin Heroes: Practice 15",
+    "startTime": 1796135400,
+    "duration": 604800,
+    "url": "https://codeforces.com/contestRegistration/2286",
+    "status": "recent"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0217 Beta",
     "startTime": 1796727600,
@@ -165,30 +165,6 @@
     "startTime": 1796524200,
     "duration": 5400,
     "url": "https://leetcode.com/contest/weekly-contest-531",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1139 (Div. 2)",
-    "startTime": 1796481300,
-    "duration": 7200,
-    "url": "https://codeforces.com/contestRegistration/2294",
-    "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Biweekly Contest 197",
-    "startTime": 1796481000,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/biweekly-contest-197",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Beginner Contest 487",
-    "startTime": 1796472000,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc487",
     "status": "recent"
   }
 ]
