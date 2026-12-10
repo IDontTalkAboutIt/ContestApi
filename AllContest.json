@@ -16,14 +16,6 @@
     "status": "running"
   },
   {
-    "platform": "CodeChef",
-    "name": "Starters 268(Rated till 5 Star)",
-    "startTime": 1796826600,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START268",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0219 Beta",
     "startTime": 1796900400,
@@ -118,6 +110,22 @@
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc489",
     "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Starters 270",
+    "startTime": 1798036200,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START270",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Starters 268(Rated till 5 Star)",
+    "startTime": 1796826600,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START268",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
