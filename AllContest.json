@@ -21,7 +21,7 @@
     "startTime": 1796986800,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0220",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "CodeForces",
@@ -29,6 +29,14 @@
     "startTime": 1796999700,
     "duration": 8100,
     "url": "https://codeforces.com/contestRegistration/2295",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓗ◉ HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+    "startTime": 1797039000,
+    "duration": 21600,
+    "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
     "status": "future"
   },
   {
@@ -101,6 +109,14 @@
     "startTime": 1797690600,
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-198",
+    "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 533",
+    "startTime": 1797733800,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-533",
     "status": "future"
   },
   {
