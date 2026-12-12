@@ -17,27 +17,11 @@
   },
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0220 Beta",
-    "startTime": 1796986800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0220",
-    "status": "running"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1140 (Div. 3)",
-    "startTime": 1796999700,
-    "duration": 8100,
-    "url": "https://codeforces.com/contestRegistration/2295",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓗ◉ HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
     "startTime": 1797039000,
     "duration": 21600,
     "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "AtCoder",
@@ -77,6 +61,22 @@
     "startTime": 1797163200,
     "duration": 10800,
     "url": "https://atcoder.jp/contests/agc080",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0221 Beta",
+    "startTime": 1797246000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0221",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 033 (Rated)",
+    "startTime": 1797255000,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY033",
     "status": "future"
   },
   {
@@ -136,6 +136,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1140 (Div. 3)",
+    "startTime": 1796999700,
+    "duration": 8100,
+    "url": "https://codeforces.com/contestRegistration/2295",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0220 Beta",
+    "startTime": 1796986800,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0220",
+    "status": "recent"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0219 Beta",
     "startTime": 1796900400,
@@ -157,30 +173,6 @@
     "startTime": 1796814000,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0218",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Kotlin Heroes: Episode 15",
-    "startTime": 1796740500,
-    "duration": 9000,
-    "url": "https://codeforces.com/contestRegistration/2282",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Kotlin Heroes: Practice 15",
-    "startTime": 1796135400,
-    "duration": 604800,
-    "url": "https://codeforces.com/contestRegistration/2286",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0217 Beta",
-    "startTime": 1796727600,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0217",
     "status": "recent"
   }
 ]
