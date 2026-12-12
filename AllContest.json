@@ -16,28 +16,12 @@
     "status": "running"
   },
   {
-    "platform": "AtCoder",
-    "name": "Ⓗ◉ HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-    "startTime": 1797039000,
-    "duration": 21600,
-    "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-    "status": "running"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Beginner Contest 488",
-    "startTime": 1797076800,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc488",
-    "status": "future"
-  },
-  {
     "platform": "HackerRank",
     "name": "Orchestrate December'26",
     "startTime": 1797078600,
     "duration": 86400,
     "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "LeetCode",
@@ -136,6 +120,38 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓗ◉ AtCoder Heuristic Contest 076",
+    "startTime": 1798264800,
+    "duration": 14400,
+    "url": "https://atcoder.jp/contests/ahc076",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+    "startTime": 1798286400,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc490",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Beginner Contest 488",
+    "startTime": 1797076800,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc488",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓗ◉ HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+    "startTime": 1797039000,
+    "duration": 21600,
+    "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
+    "status": "recent"
+  },
+  {
     "platform": "CodeForces",
     "name": "Codeforces Round 1140 (Div. 3)",
     "startTime": 1796999700,
@@ -157,22 +173,6 @@
     "startTime": 1796900400,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0219",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 268(Rated till 5 Star)",
-    "startTime": 1796826600,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START268",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0218 Beta",
-    "startTime": 1796814000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0218",
     "status": "recent"
   }
 ]
