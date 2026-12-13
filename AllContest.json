@@ -24,20 +24,12 @@
     "status": "running"
   },
   {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 532",
-    "startTime": 1797129000,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-532",
-    "status": "future"
-  },
-  {
     "platform": "CodeForces",
     "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
     "startTime": 1797149100,
     "duration": 18000,
     "url": "https://codeforces.com/contestRegistration/2296",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "AtCoder",
@@ -73,7 +65,7 @@
   },
   {
     "platform": "CodeForces",
-    "name": "Codeforces Round (Div. 2)",
+    "name": "Codeforces Round 1141 (Div. 2)",
     "startTime": 1797345300,
     "duration": 7200,
     "url": "https://codeforces.com/contestRegistration/2297",
@@ -134,6 +126,14 @@
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc490",
     "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 532",
+    "startTime": 1797129000,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-532",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
