@@ -17,26 +17,10 @@
   },
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0221 Beta",
-    "startTime": 1797246000,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0222 Beta",
+    "startTime": 1797332400,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0221",
-    "status": "future"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 033 (Rated)",
-    "startTime": 1797255000,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY033",
-    "status": "future"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-    "startTime": 1797258900,
-    "duration": 7200,
-    "url": "https://codeforces.com/contestRegistration/2293",
+    "url": "https://atcoder.jp/contests/awc0222",
     "status": "future"
   },
   {
@@ -120,6 +104,30 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+    "startTime": 1797258900,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2293",
+    "status": "recent"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 033 (Rated)",
+    "startTime": 1797255000,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY033",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0221 Beta",
+    "startTime": 1797246000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0221",
+    "status": "recent"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 080",
     "startTime": 1797163200,
@@ -173,14 +181,6 @@
     "startTime": 1796999700,
     "duration": 8100,
     "url": "https://codeforces.com/contestRegistration/2295",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0220 Beta",
-    "startTime": 1796986800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0220",
     "status": "recent"
   }
 ]
