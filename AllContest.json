@@ -16,19 +16,19 @@
     "status": "running"
   },
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0222 Beta",
-    "startTime": 1797332400,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0222",
-    "status": "future"
-  },
-  {
     "platform": "CodeForces",
     "name": "Codeforces Round 1141 (Div. 2)",
     "startTime": 1797345300,
     "duration": 7200,
     "url": "https://codeforces.com/contestRegistration/2297",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0223 Beta",
+    "startTime": 1797418800,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0223",
     "status": "future"
   },
   {
@@ -53,6 +53,14 @@
     "startTime": 1797733800,
     "duration": 5400,
     "url": "https://leetcode.com/contest/weekly-contest-533",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+    "startTime": 1797757500,
+    "duration": 18000,
+    "url": "https://codeforces.com/contestRegistration/2299",
     "status": "future"
   },
   {
@@ -96,12 +104,28 @@
     "status": "future"
   },
   {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 534",
+    "startTime": 1798338600,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-534",
+    "status": "future"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 081",
     "startTime": 1798372800,
     "duration": 10800,
     "url": "https://atcoder.jp/contests/agc081",
     "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0222 Beta",
+    "startTime": 1797332400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0222",
+    "status": "recent"
   },
   {
     "platform": "CodeForces",
@@ -165,22 +189,6 @@
     "startTime": 1797076800,
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc488",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓗ◉ HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-    "startTime": 1797039000,
-    "duration": 21600,
-    "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1140 (Div. 3)",
-    "startTime": 1796999700,
-    "duration": 8100,
-    "url": "https://codeforces.com/contestRegistration/2295",
     "status": "recent"
   }
 ]
