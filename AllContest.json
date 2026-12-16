@@ -17,18 +17,10 @@
   },
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0223 Beta",
-    "startTime": 1797418800,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0224 Beta",
+    "startTime": 1797505200,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0223",
-    "status": "future"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 269",
-    "startTime": 1797431400,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START269",
+    "url": "https://atcoder.jp/contests/awc0224",
     "status": "future"
   },
   {
@@ -97,7 +89,7 @@
   },
   {
     "platform": "CodeForces",
-    "name": "Codeforces Round (Div. 3)",
+    "name": "Codeforces Round 1143 (Div. 3)",
     "startTime": 1798122900,
     "duration": 9000,
     "url": "https://codeforces.com/contestRegistration/2305",
@@ -121,7 +113,7 @@
   },
   {
     "platform": "CodeForces",
-    "name": "Codeforces Round (Div. 2)",
+    "name": "Codeforces Round 1144 (Div. 2)",
     "startTime": 1798295700,
     "duration": 7200,
     "url": "https://codeforces.com/contestRegistration/2300",
@@ -150,6 +142,30 @@
     "duration": 10800,
     "url": "https://codeforces.com/contestRegistration/2301",
     "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Starters 271",
+    "startTime": 1798641000,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START271",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Starters 269",
+    "startTime": 1797431400,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START269",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0223 Beta",
+    "startTime": 1797418800,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0223",
+    "status": "recent"
   },
   {
     "platform": "CodeForces",
@@ -189,30 +205,6 @@
     "startTime": 1797246000,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0221",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Grand Contest 080",
-    "startTime": 1797163200,
-    "duration": 10800,
-    "url": "https://atcoder.jp/contests/agc080",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-    "startTime": 1797149100,
-    "duration": 18000,
-    "url": "https://codeforces.com/contestRegistration/2296",
-    "status": "recent"
-  },
-  {
-    "platform": "HackerRank",
-    "name": "Orchestrate December'26",
-    "startTime": 1797078600,
-    "duration": 86400,
-    "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges",
     "status": "recent"
   }
 ]
