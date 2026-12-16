@@ -16,14 +16,6 @@
     "status": "running"
   },
   {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1141 (Div. 2)",
-    "startTime": 1797345300,
-    "duration": 7200,
-    "url": "https://codeforces.com/contestRegistration/2297",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0223 Beta",
     "startTime": 1797418800,
@@ -73,10 +65,26 @@
   },
   {
     "platform": "CodeForces",
+    "name": "Codeforces Round 1142 (Div. 1)",
+    "startTime": 1797950100,
+    "duration": 10800,
+    "url": "https://codeforces.com/contestRegistration/2302",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1142 (Div. 2)",
+    "startTime": 1797950100,
+    "duration": 10800,
+    "url": "https://codeforces.com/contestRegistration/2303",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
     "name": "Codeforces Round 1142 (Div. 3)",
     "startTime": 1797950100,
-    "duration": 8100,
-    "url": "https://codeforces.com/contestRegistration/2298",
+    "duration": 10800,
+    "url": "https://codeforces.com/contestRegistration/2304",
     "status": "future"
   },
   {
@@ -85,6 +93,14 @@
     "startTime": 1798036200,
     "duration": 7200,
     "url": "https://www.codechef.com/START270",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Codeforces Round (Div. 3)",
+    "startTime": 1798122900,
+    "duration": 9000,
+    "url": "https://codeforces.com/contestRegistration/2305",
     "status": "future"
   },
   {
@@ -104,6 +120,14 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Codeforces Round (Div. 2)",
+    "startTime": 1798295700,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2300",
+    "status": "future"
+  },
+  {
     "platform": "LeetCode",
     "name": "Weekly Contest 534",
     "startTime": 1798338600,
@@ -118,6 +142,22 @@
     "duration": 10800,
     "url": "https://atcoder.jp/contests/agc081",
     "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Good Bye 2026",
+    "startTime": 1798554900,
+    "duration": 10800,
+    "url": "https://codeforces.com/contestRegistration/2301",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1141 (Div. 2)",
+    "startTime": 1797345300,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2297",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
@@ -173,22 +213,6 @@
     "startTime": 1797078600,
     "duration": 86400,
     "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges",
-    "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 532",
-    "startTime": 1797129000,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-532",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Beginner Contest 488",
-    "startTime": 1797076800,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc488",
     "status": "recent"
   }
 ]
