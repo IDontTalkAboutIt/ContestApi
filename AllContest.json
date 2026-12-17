@@ -17,10 +17,10 @@
   },
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0224 Beta",
-    "startTime": 1797505200,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0225 Beta",
+    "startTime": 1797591600,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0224",
+    "url": "https://atcoder.jp/contests/awc0225",
     "status": "future"
   },
   {
@@ -152,6 +152,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0224 Beta",
+    "startTime": 1797505200,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0224",
+    "status": "recent"
+  },
+  {
     "platform": "CodeChef",
     "name": "Starters 269",
     "startTime": 1797431400,
@@ -197,14 +205,6 @@
     "startTime": 1797255000,
     "duration": 10800,
     "url": "https://www.codechef.com/DSAMONDAY033",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0221 Beta",
-    "startTime": 1797246000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0221",
     "status": "recent"
   }
 ]
