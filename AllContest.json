@@ -190,21 +190,5 @@
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0222",
     "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-    "startTime": 1797258900,
-    "duration": 7200,
-    "url": "https://codeforces.com/contestRegistration/2293",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 033 (Rated)",
-    "startTime": 1797255000,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY033",
-    "status": "recent"
   }
 ]
