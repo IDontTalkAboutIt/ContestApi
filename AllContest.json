@@ -56,6 +56,14 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 034 (Rated)",
+    "startTime": 1797859800,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY034",
+    "status": "future"
+  },
+  {
     "platform": "CodeForces",
     "name": "Codeforces Round 1142 (Div. 1)",
     "startTime": 1797950100,
