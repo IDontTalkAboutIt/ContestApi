@@ -9,14 +9,6 @@
   },
   {
     "platform": "LeetCode",
-    "name": "Biweekly Contest 198",
-    "startTime": 1797690600,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/biweekly-contest-198",
-    "status": "future"
-  },
-  {
-    "platform": "LeetCode",
     "name": "Weekly Contest 533",
     "startTime": 1797733800,
     "duration": 5400,
@@ -160,6 +152,22 @@
     "status": "future"
   },
   {
+    "platform": "LeetCode",
+    "name": "Biweekly Contest 199",
+    "startTime": 1798900200,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/biweekly-contest-199",
+    "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Biweekly Contest 198",
+    "startTime": 1797690600,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/biweekly-contest-198",
+    "status": "recent"
+  },
+  {
     "platform": "HackerRank",
     "name": "RL Gym Hackathon",
     "startTime": 1796445000,
@@ -181,14 +189,6 @@
     "startTime": 1797505200,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0224",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 269",
-    "startTime": 1797431400,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START269",
     "status": "recent"
   }
 ]
