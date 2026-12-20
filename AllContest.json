@@ -8,14 +8,6 @@
     "status": "running"
   },
   {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 533",
-    "startTime": 1797733800,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-533",
-    "status": "future"
-  },
-  {
     "platform": "CodeForces",
     "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
     "startTime": 1797757500,
@@ -158,6 +150,14 @@
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-199",
     "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 533",
+    "startTime": 1797733800,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-533",
+    "status": "recent"
   },
   {
     "platform": "LeetCode",
