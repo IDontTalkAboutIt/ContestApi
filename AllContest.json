@@ -13,15 +13,7 @@
     "startTime": 1797757500,
     "duration": 18000,
     "url": "https://codeforces.com/contestRegistration/2299",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-    "startTime": 1797768000,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc489",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "AtCoder",
@@ -152,6 +144,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+    "startTime": 1797768000,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc489",
+    "status": "recent"
+  },
+  {
     "platform": "LeetCode",
     "name": "Weekly Contest 533",
     "startTime": 1797733800,
@@ -181,14 +181,6 @@
     "startTime": 1797591600,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0225",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0224 Beta",
-    "startTime": 1797505200,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0224",
     "status": "recent"
   }
 ]
