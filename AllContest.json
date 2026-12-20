@@ -8,14 +8,6 @@
     "status": "running"
   },
   {
-    "platform": "CodeForces",
-    "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-    "startTime": 1797757500,
-    "duration": 18000,
-    "url": "https://codeforces.com/contestRegistration/2299",
-    "status": "running"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0226 Beta",
     "startTime": 1797850800,
@@ -142,6 +134,14 @@
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-199",
     "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+    "startTime": 1797757500,
+    "duration": 18000,
+    "url": "https://codeforces.com/contestRegistration/2299",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
