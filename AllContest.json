@@ -9,18 +9,10 @@
   },
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0226 Beta",
-    "startTime": 1797850800,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0227 Beta",
+    "startTime": 1797937200,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0226",
-    "status": "running"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 034 (Rated)",
-    "startTime": 1797859800,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY034",
+    "url": "https://atcoder.jp/contests/awc0227",
     "status": "future"
   },
   {
@@ -136,6 +128,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 034 (Rated)",
+    "startTime": 1797859800,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY034",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0226 Beta",
+    "startTime": 1797850800,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0226",
+    "status": "recent"
+  },
+  {
     "platform": "CodeForces",
     "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
     "startTime": 1797757500,
@@ -165,22 +173,6 @@
     "startTime": 1797690600,
     "duration": 5400,
     "url": "https://leetcode.com/contest/biweekly-contest-198",
-    "status": "recent"
-  },
-  {
-    "platform": "HackerRank",
-    "name": "RL Gym Hackathon",
-    "startTime": 1796445000,
-    "duration": 1152000,
-    "url": "https://www.hackerrank.com/contests/rl-gym-dec-26/challenges",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0225 Beta",
-    "startTime": 1797591600,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0225",
     "status": "recent"
   }
 ]
