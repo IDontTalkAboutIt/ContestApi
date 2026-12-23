@@ -1,18 +1,10 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0228 Beta",
-    "startTime": 1798023600,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0229 Beta",
+    "startTime": 1798110000,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0228",
-    "status": "future"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 270",
-    "startTime": 1798036200,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START270",
+    "url": "https://atcoder.jp/contests/awc0229",
     "status": "future"
   },
   {
@@ -104,6 +96,30 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Starters 272",
+    "startTime": 1799245800,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START272",
+    "status": "future"
+  },
+  {
+    "platform": "CodeChef",
+    "name": "Starters 270",
+    "startTime": 1798036200,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START270",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0228 Beta",
+    "startTime": 1798023600,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0228",
+    "status": "recent"
+  },
+  {
     "platform": "CodeForces",
     "name": "Codeforces Round 1142 (Div. 1)",
     "startTime": 1797950100,
@@ -157,22 +173,6 @@
     "startTime": 1797850800,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0226",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-    "startTime": 1797757500,
-    "duration": 18000,
-    "url": "https://codeforces.com/contestRegistration/2299",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-    "startTime": 1797768000,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc489",
     "status": "recent"
   }
 ]
