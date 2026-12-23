@@ -174,13 +174,5 @@
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc489",
     "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 533",
-    "startTime": 1797733800,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-533",
-    "status": "recent"
   }
 ]
