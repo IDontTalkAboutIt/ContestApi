@@ -1,13 +1,5 @@
 [
   {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1143 (Div. 3)",
-    "startTime": 1798122900,
-    "duration": 9000,
-    "url": "https://codeforces.com/contestRegistration/2305",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0230 Beta",
     "startTime": 1798196400,
@@ -104,6 +96,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeForces",
+    "name": "Codeforces Round (Div. 2)",
+    "startTime": 1799332500,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2307",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1143 (Div. 3)",
+    "startTime": 1798122900,
+    "duration": 9000,
+    "url": "https://codeforces.com/contestRegistration/2305",
+    "status": "recent"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0229 Beta",
     "startTime": 1798110000,
@@ -165,14 +173,6 @@
     "startTime": 1796727600,
     "duration": 1209600,
     "url": "https://codeforces.com/contestRegistration/2291",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 034 (Rated)",
-    "startTime": 1797859800,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY034",
     "status": "recent"
   }
 ]
