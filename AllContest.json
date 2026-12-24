@@ -1,18 +1,18 @@
 [
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0229 Beta",
-    "startTime": 1798110000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0229",
-    "status": "future"
-  },
-  {
     "platform": "CodeForces",
     "name": "Codeforces Round 1143 (Div. 3)",
     "startTime": 1798122900,
     "duration": 9000,
     "url": "https://codeforces.com/contestRegistration/2305",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0230 Beta",
+    "startTime": 1798196400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0230",
     "status": "future"
   },
   {
@@ -104,6 +104,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0229 Beta",
+    "startTime": 1798110000,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0229",
+    "status": "recent"
+  },
+  {
     "platform": "CodeChef",
     "name": "Starters 270",
     "startTime": 1798036200,
@@ -165,14 +173,6 @@
     "startTime": 1797859800,
     "duration": 10800,
     "url": "https://www.codechef.com/DSAMONDAY034",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0226 Beta",
-    "startTime": 1797850800,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0226",
     "status": "recent"
   }
 ]
