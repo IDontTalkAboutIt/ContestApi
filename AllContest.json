@@ -1,14 +1,6 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0230 Beta",
-    "startTime": 1798196400,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0230",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓗ◉ AtCoder Heuristic Contest 076",
     "startTime": 1798264800,
     "duration": 14400,
@@ -48,6 +40,14 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0231 Beta",
+    "startTime": 1798455600,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0231",
+    "status": "future"
+  },
+  {
     "platform": "CodeForces",
     "name": "Good Bye 2026",
     "startTime": 1798554900,
@@ -80,6 +80,14 @@
     "status": "future"
   },
   {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 535",
+    "startTime": 1798943400,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-535",
+    "status": "future"
+  },
+  {
     "platform": "CodeForces",
     "name": "Hello 2027",
     "startTime": 1799159700,
@@ -102,6 +110,14 @@
     "duration": 7200,
     "url": "https://codeforces.com/contestRegistration/2307",
     "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0230 Beta",
+    "startTime": 1798196400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0230",
+    "status": "recent"
   },
   {
     "platform": "CodeForces",
@@ -157,22 +173,6 @@
     "startTime": 1797950100,
     "duration": 10800,
     "url": "https://codeforces.com/contestRegistration/2304",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0227 Beta",
-    "startTime": 1797937200,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0227",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-    "startTime": 1796727600,
-    "duration": 1209600,
-    "url": "https://codeforces.com/contestRegistration/2291",
     "status": "recent"
   }
 ]
