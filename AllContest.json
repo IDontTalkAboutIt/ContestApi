@@ -1,21 +1,5 @@
 [
   {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
-    "startTime": 1798286400,
-    "duration": 6000,
-    "url": "https://atcoder.jp/contests/abc490",
-    "status": "future"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1144 (Div. 2)",
-    "startTime": 1798295700,
-    "duration": 7200,
-    "url": "https://codeforces.com/contestRegistration/2300",
-    "status": "future"
-  },
-  {
     "platform": "LeetCode",
     "name": "Weekly Contest 534",
     "startTime": 1798338600,
@@ -113,6 +97,30 @@
   },
   {
     "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+    "startTime": 1799496000,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc492",
+    "status": "future"
+  },
+  {
+    "platform": "CodeForces",
+    "name": "Codeforces Round 1144 (Div. 2)",
+    "startTime": 1798295700,
+    "duration": 7200,
+    "url": "https://codeforces.com/contestRegistration/2300",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+    "startTime": 1798286400,
+    "duration": 6000,
+    "url": "https://atcoder.jp/contests/abc490",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
     "name": "Ⓗ◉ AtCoder Heuristic Contest 076",
     "startTime": 1798264800,
     "duration": 14400,
@@ -141,22 +149,6 @@
     "startTime": 1798110000,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0229",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 270",
-    "startTime": 1798036200,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START270",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0228 Beta",
-    "startTime": 1798023600,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0228",
     "status": "recent"
   }
 ]
