@@ -1,14 +1,6 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓗ◉ AtCoder Heuristic Contest 076",
-    "startTime": 1798264800,
-    "duration": 14400,
-    "url": "https://atcoder.jp/contests/ahc076",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
     "startTime": 1798286400,
     "duration": 6000,
@@ -118,6 +110,14 @@
     "duration": 7200,
     "url": "https://codeforces.com/contestRegistration/2307",
     "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓗ◉ AtCoder Heuristic Contest 076",
+    "startTime": 1798264800,
+    "duration": 14400,
+    "url": "https://atcoder.jp/contests/ahc076",
+    "status": "recent"
   },
   {
     "platform": "AtCoder",
