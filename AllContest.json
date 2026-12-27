@@ -1,13 +1,5 @@
 [
   {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 534",
-    "startTime": 1798338600,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-534",
-    "status": "future"
-  },
-  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 081",
     "startTime": 1798372800,
@@ -97,11 +89,27 @@
   },
   {
     "platform": "AtCoder",
+    "name": "Ⓗ◉ AtCoder Heuristic Contest 077",
+    "startTime": 1799474400,
+    "duration": 14400,
+    "url": "https://atcoder.jp/contests/ahc077",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
     "startTime": 1799496000,
     "duration": 6000,
     "url": "https://atcoder.jp/contests/abc492",
     "status": "future"
+  },
+  {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 534",
+    "startTime": 1798338600,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-534",
+    "status": "recent"
   },
   {
     "platform": "CodeForces",
