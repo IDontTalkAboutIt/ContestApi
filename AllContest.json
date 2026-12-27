@@ -1,14 +1,6 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Grand Contest 081",
-    "startTime": 1798372800,
-    "duration": 10800,
-    "url": "https://atcoder.jp/contests/agc081",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0231 Beta",
     "startTime": 1798455600,
     "duration": 3600,
@@ -104,6 +96,22 @@
     "status": "future"
   },
   {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+    "startTime": 1799582400,
+    "duration": 7200,
+    "url": "https://atcoder.jp/contests/arc235",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Grand Contest 081",
+    "startTime": 1798372800,
+    "duration": 10800,
+    "url": "https://atcoder.jp/contests/agc081",
+    "status": "recent"
+  },
+  {
     "platform": "LeetCode",
     "name": "Weekly Contest 534",
     "startTime": 1798338600,
@@ -149,14 +157,6 @@
     "startTime": 1798122900,
     "duration": 9000,
     "url": "https://codeforces.com/contestRegistration/2305",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0229 Beta",
-    "startTime": 1798110000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0229",
     "status": "recent"
   }
 ]
