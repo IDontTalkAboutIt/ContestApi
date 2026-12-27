@@ -150,13 +150,5 @@
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0230",
     "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Codeforces Round 1143 (Div. 3)",
-    "startTime": 1798122900,
-    "duration": 9000,
-    "url": "https://codeforces.com/contestRegistration/2305",
-    "status": "recent"
   }
 ]
