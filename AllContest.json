@@ -1,18 +1,10 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0231 Beta",
-    "startTime": 1798455600,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0232 Beta",
+    "startTime": 1798542000,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0231",
-    "status": "future"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Monday Munch - DSA Challenge 035 (Rated)",
-    "startTime": 1798464600,
-    "duration": 10800,
-    "url": "https://www.codechef.com/DSAMONDAY035",
+    "url": "https://atcoder.jp/contests/awc0232",
     "status": "future"
   },
   {
@@ -112,6 +104,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 035 (Rated)",
+    "startTime": 1798464600,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY035",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0231 Beta",
+    "startTime": 1798455600,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0231",
+    "status": "recent"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 081",
     "startTime": 1798372800,
@@ -149,14 +157,6 @@
     "startTime": 1798264800,
     "duration": 14400,
     "url": "https://atcoder.jp/contests/ahc076",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0230 Beta",
-    "startTime": 1798196400,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0230",
     "status": "recent"
   }
 ]
