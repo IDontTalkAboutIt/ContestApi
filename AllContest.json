@@ -105,6 +105,14 @@
   },
   {
     "platform": "AtCoder",
+    "name": "Ⓐ◉ AAL Contest 002: Interactive 24",
+    "startTime": 1799640000,
+    "duration": 21600,
+    "url": "https://atcoder.jp/contests/aalc002",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Grand Contest 081",
     "startTime": 1798372800,
     "duration": 10800,
