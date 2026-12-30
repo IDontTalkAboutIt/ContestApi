@@ -5,11 +5,11 @@
     "startTime": 1798628400,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0233",
-    "status": "future"
+    "status": "running"
   },
   {
     "platform": "CodeChef",
-    "name": "Starters 271",
+    "name": "Starters 271(Rated till 6 Star)",
     "startTime": 1798641000,
     "duration": 7200,
     "url": "https://www.codechef.com/START271",
@@ -141,14 +141,6 @@
     "startTime": 1798372800,
     "duration": 10800,
     "url": "https://atcoder.jp/contests/agc081",
-    "status": "recent"
-  },
-  {
-    "platform": "LeetCode",
-    "name": "Weekly Contest 534",
-    "startTime": 1798338600,
-    "duration": 5400,
-    "url": "https://leetcode.com/contest/weekly-contest-534",
     "status": "recent"
   }
 ]
