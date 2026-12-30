@@ -1,18 +1,10 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0233 Beta",
-    "startTime": 1798628400,
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0234 Beta",
+    "startTime": 1798714800,
     "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0233",
-    "status": "running"
-  },
-  {
-    "platform": "CodeChef",
-    "name": "Starters 271(Rated till 6 Star)",
-    "startTime": 1798641000,
-    "duration": 7200,
-    "url": "https://www.codechef.com/START271",
+    "url": "https://atcoder.jp/contests/awc0234",
     "status": "future"
   },
   {
@@ -104,6 +96,22 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Starters 271(Rated till 6 Star)",
+    "startTime": 1798641000,
+    "duration": 7200,
+    "url": "https://www.codechef.com/START271",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0233 Beta",
+    "startTime": 1798628400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0233",
+    "status": "recent"
+  },
+  {
     "platform": "CodeForces",
     "name": "Good Bye 2026",
     "startTime": 1798554900,
@@ -133,14 +141,6 @@
     "startTime": 1798455600,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0231",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Grand Contest 081",
-    "startTime": 1798372800,
-    "duration": 10800,
-    "url": "https://atcoder.jp/contests/agc081",
     "status": "recent"
   }
 ]
