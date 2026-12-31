@@ -72,6 +72,14 @@
     "status": "future"
   },
   {
+    "platform": "LeetCode",
+    "name": "Weekly Contest 536",
+    "startTime": 1799548200,
+    "duration": 5400,
+    "url": "https://leetcode.com/contest/weekly-contest-536",
+    "status": "future"
+  },
+  {
     "platform": "AtCoder",
     "name": "Ⓐ◉ ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
     "startTime": 1799582400,
