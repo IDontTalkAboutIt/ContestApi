@@ -1,14 +1,6 @@
 [
   {
     "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0235 Beta",
-    "startTime": 1798801200,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0235",
-    "status": "future"
-  },
-  {
-    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
     "startTime": 1798891200,
     "duration": 6000,
@@ -29,6 +21,14 @@
     "startTime": 1798943400,
     "duration": 5400,
     "url": "https://leetcode.com/contest/weekly-contest-535",
+    "status": "future"
+  },
+  {
+    "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0236 Beta",
+    "startTime": 1799060400,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0236",
     "status": "future"
   },
   {
@@ -105,6 +105,14 @@
   },
   {
     "platform": "AtCoder",
+    "name": "Ⓐ◉ AtCoder Weekday Contest 0235 Beta",
+    "startTime": 1798801200,
+    "duration": 3600,
+    "url": "https://atcoder.jp/contests/awc0235",
+    "status": "recent"
+  },
+  {
+    "platform": "AtCoder",
     "name": "Ⓐ◉ AtCoder Weekday Contest 0234 Beta",
     "startTime": 1798714800,
     "duration": 3600,
@@ -133,14 +141,6 @@
     "startTime": 1798554900,
     "duration": 10800,
     "url": "https://codeforces.com/contestRegistration/2301",
-    "status": "recent"
-  },
-  {
-    "platform": "AtCoder",
-    "name": "Ⓐ◉ AtCoder Weekday Contest 0232 Beta",
-    "startTime": 1798542000,
-    "duration": 3600,
-    "url": "https://atcoder.jp/contests/awc0232",
     "status": "recent"
   }
 ]
