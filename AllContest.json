@@ -32,6 +32,14 @@
     "status": "future"
   },
   {
+    "platform": "CodeChef",
+    "name": "Monday Munch - DSA Challenge 036 (Rated)",
+    "startTime": 1799069400,
+    "duration": 10800,
+    "url": "https://www.codechef.com/DSAMONDAY036",
+    "status": "future"
+  },
+  {
     "platform": "CodeForces",
     "name": "Hello 2027",
     "startTime": 1799159700,
@@ -133,14 +141,6 @@
     "startTime": 1798628400,
     "duration": 3600,
     "url": "https://atcoder.jp/contests/awc0233",
-    "status": "recent"
-  },
-  {
-    "platform": "CodeForces",
-    "name": "Good Bye 2026",
-    "startTime": 1798554900,
-    "duration": 10800,
-    "url": "https://codeforces.com/contestRegistration/2301",
     "status": "recent"
   }
 ]
